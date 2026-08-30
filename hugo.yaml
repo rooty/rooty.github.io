@@ -493,6 +493,26 @@ params:
           # - icon: fab fa-twitter
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
 
+      - title: Proxy-LLM
+        content: |
+            - Requests to LLMs and other AI services through a proxy server
+        image: /images/projects/proxy-llm.png
+        badges:
+          - "llm"
+          - "openai"
+          - "claude"
+          - "ollama"
+        featured:
+          name: Proxy-LLM
+          link: https://github.com/rooty/proxy-llm
+        links:
+          # - icon: fa fa-envelope
+          #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
+          - icon: fab fa-github
+            url: https://github.com/rooty/proxy-llm
+          # - icon: fab fa-twitter
+          #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
+
       - title: KeepSolid
         content: |
             KeepSolid is an international product development company headquartered in New York, USA. 
