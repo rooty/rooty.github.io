@@ -170,7 +170,7 @@ params:
   about:
     enable: true
     title: "About Me"
-    image: "/images/mvv3.jpeg"
+    image: "/images/mvv3.jpg"
     content: |
       I am an engineer with over 20 years of experience in IT industry.
     
