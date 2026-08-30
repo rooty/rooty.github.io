@@ -606,7 +606,7 @@ params:
       title: Recent Posts
       enable: true
       disableFeaturedImage: false
-     socialNetworks:
+      socialNetworks:
        github: https://github.com/rooty
        linkedin: https://linkedin.com/in/rooty
     #   twitter: https://twitter.com
