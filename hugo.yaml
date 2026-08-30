@@ -401,8 +401,8 @@ params:
       - title: "Engineer of Electionics and Computer Engineering"
         school:
           name: "Odessa State Enviroment University"
-          # url: "https://example.org"
-        date: "2013 - 2015"
+          url: "https://odeku.edu.ua"
+        date: "1990 - 1996"
         GPA: "4.0 out of 5.0"
         content: |-
           - Odessa State Environmental University has a glorious history, which begins with May 1932. During this time, 
