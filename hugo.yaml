@@ -206,6 +206,7 @@ params:
         - "Ollama"
         - "OpenAI"
         - "Claude"
+        - "Gemini"
         - "Hugging Face"
         - "Qdrant"
         - "Apache Tika"
@@ -218,7 +219,7 @@ params:
     # title: "Custom Name"
     items:
       - job: "AI Engineer)"
-        company: "Privagte"
+        company: "Private"
         companyUrl: "https://smart-biz.pl"
         date: "Nov 2025 - present"
         featuredLink:
@@ -400,7 +401,7 @@ params:
       - title: "Engineer of Electionics and Computer Engineering"
         school:
           name: "Odessa State Enviroment University"
-          url: "https://example.org"
+          # url: "https://example.org"
         date: "2013 - 2015"
         GPA: "4.0 out of 5.0"
         content: |-
@@ -506,6 +507,7 @@ params:
           - "wiregurad"
           - "ikev1"
           - "ikev2"
+          - "xray"
         links:
           # - icon: fa fa-envelope
           #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
@@ -535,7 +537,7 @@ params:
           # - icon: fab fa-twitter
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: ICN ISP
-        content: Ukrainian  Internet service                 
+        content: ICN ISP is a Ukrainian Internet service provider that offers a wide range of services, including high-speed internet access, web hosting, domain registration, and cloud solutions. The company is known for its reliable and secure services, catering to both individual and business clients. ICN ISP has a strong presence in the Ukrainian market and is committed to providing excellent customer support and innovative solutions to meet the evolving needs of its users.              
         image: /images/projects/icn.png
         featured:
           name: ICN ISP
