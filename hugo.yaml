@@ -455,6 +455,7 @@ params:
           Supports TLS operation mode (HTTP(S) proxy over TLS).
           Supports client authentication with client TLS certificates.
           Supports HTTP/2.
+        image: /images/projects/proxy-vpn.png
         badges:
           - "vpn"
           - "openvpn"
@@ -476,6 +477,7 @@ params:
             - Supports TLS operation mode (HTTP(S) proxy over TLS)
             - Supports client authentication with client TLS certificates
             - Supports HTTP/2
+        image: /images/projects/proxy-vpn.png
         badges:
           - "vpn"
           - "wireguard"
