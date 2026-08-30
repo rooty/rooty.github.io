@@ -15,10 +15,10 @@ outputs:
 enableRobotsTXT: true
 
 services:
-  googleAnalytics:
-    id: G-EB1GPQLRBT
-  #disqus:
-    #shortname: your-disqus-shortname
+  #googleAnalytics:
+  #  id: G-EB1GPQLRBT
+  disqus:
+    shortname: wline
 
 pagination:
   pagerSize: 3
@@ -161,7 +161,7 @@ params:
         - icon: fab fa-linkedin
           url: https://www.linkedin.com/in/rooty/
         - icon: fas fa-envelope
-          url: mailto:?subject=personal_site&to=rooty@chm.od.ua
+          url: mailto:?subject=personal_site&to=blackrooty@gmail.com
       # customIcons:
       #   - icon: /fav.png
       #     url: "https://example.com"
@@ -188,6 +188,7 @@ params:
         - "Go"
         - "Django"
         - "Flask"
+        - "FastAPI"
         - "GIN"
         - "MySQL"
         - "PostgreSQL"
@@ -198,16 +199,41 @@ params:
         - "Visual Studio Code"
         - "Python"
         - "PHP"
+        - "tool-calling"
+        - "Hermes Agent"
+        - "MCP"
+        - "LLM"
+        - "Ollama"
+        - "OpenAI"
+        - "Claude"
+        - "Hugging Face"
+        - "Qdrant"
+        - "Apache Tika"
+
+
 
   # Experience
   experience:
     enable: true
     # title: "Custom Name"
     items:
+      - job: "AI Engineer)"
+        company: "Privagte"
+        companyUrl: "https://smart-biz.pl"
+        date: "Nov 2025 - present"
+        featuredLink:
+          enable: true
+          name: "Smart-Biz"
+          url: "https://smart-biz.pl"
+        content: |            
+            - LLM Agents
+            - Model Context Protocol (MCP)
+            - Scipts - bash, python
+            - Hermes Agent
       - job: "DevOps Engineer"
         company: "TopTenLead"
         companyUrl: "https://toptenlead.com"
-        date: "Okt 2024 - present"
+        date: "Okt 2024 - Okt 2025"
         featuredLink:
           enable: true
           name: "TopTenLead"
@@ -580,9 +606,9 @@ params:
       title: Recent Posts
       enable: true
       disableFeaturedImage: false
-    # socialNetworks:
-    #   github: https://github.com
-    #   linkedin: https://linkedin.com
+     socialNetworks:
+       github: https://github.com/rooty
+       linkedin: https://linkedin.com/in/rooty
     #   twitter: https://twitter.com
     #   instagram: https://instagram.com
     #   facebook: https://facebook.com
