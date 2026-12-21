@@ -448,6 +448,24 @@ params:
     enable: true
     # title: "Custom Name"
     items:
+      - title: Weather forecast Radar
+        content: >
+          Features.  Weather forecast, live precipitation radar, AI daily briefings, and Telegram 
+          alerts — running on a single Cloudflare Worker.
+        image: /images/projects/weather-forecast-radar.png
+        badges:
+          - "Weather"
+          - "radar"
+        featured:
+          name: weather-forecast-radar
+          link: https://github.com/rooty/wh-radar
+        links:
+          # - icon: fa fa-envelope
+          #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
+          - icon: fab fa-github
+            url: https://github.com/rooty/uptime/
+          # - icon: fab fa-twitter
+          #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: PHP-FPM Watchdog
         content: >
           Features.  Небольшой сервис на Python 3, который опрашивает status-страницу PHP-FPM напрямую по FastCGI. 
@@ -458,8 +476,8 @@ params:
           - "php"
           - "uptime"
         featured:
-          name: AstroProgram
-          link: https://github.com/rooty/astro/
+          name: php-watch-dog
+          link: https://github.com/rooty/php-watch-dog/
         links:
           # - icon: fa fa-envelope
           #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
