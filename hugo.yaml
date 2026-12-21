@@ -590,52 +590,52 @@ params:
           # - icon: fab fa-twitter
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
 
-      - title: KeepSolid
-        content: |
-          KeepSolid is an international product development company headquartered in New York, USA. 
-          We offer a wide range of solutions and services - from improved productivity to data protection 
-          and internet security - for both individual and corporate clients. Our key services and solutions 
-          are VPN Unlimited, Photo Transfer WiFi, Private Browser and To Do Checklist.
-        image: /images/projects/keepsolid.png
-        featured:
-          name: VPN Unlimited
-          link: https://www.vpnunlimited.com/
-        badges:
-          - "vpn"
-          - "openvpn"
-          - "wiregurad"
-          - "ikev1"
-          - "ikev2"
-          - "xray"
-        links:
-          # - icon: fa fa-envelope
-          #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
-          - icon: fab fa-github
-            url: https://github.com/rooty/rooty
-          # - icon: fab fa-twitter
-          #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
+      # - title: KeepSolid
+      #   content: |
+      #     KeepSolid is an international product development company headquartered in New York, USA.
+      #     We offer a wide range of solutions and services - from improved productivity to data protection
+      #     and internet security - for both individual and corporate clients. Our key services and solutions
+      #     are VPN Unlimited, Photo Transfer WiFi, Private Browser and To Do Checklist.
+      #   image: /images/projects/keepsolid.png
+      #   featured:
+      #     name: VPN Unlimited
+      #     link: https://www.vpnunlimited.com/
+      #   badges:
+      #     - "vpn"
+      #     - "openvpn"
+      #     - "wiregurad"
+      #     - "ikev1"
+      #     - "ikev2"
+      #     - "xray"
+      #   links:
+      #     # - icon: fa fa-envelope
+      #     #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
+      #     - icon: fab fa-github
+      #       url: https://github.com/rooty/rooty
+      #     # - icon: fab fa-twitter
+      #     #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
 
-      - title: VPN Unlimited
-        content:
-          Want to get access to otherwise restricted web content? Do not trust your WiFi connection? Need to ensure online security? Our VPN service sets you free from bandwidth, speed or connection limits! Enjoy your favorite online resources anywhere, anytime!
-          VPN Unlimited lets evaluate highest quality of our VPN servers for 10 days free of charge. We offer a choice of time-limited subscriptions.
-        image: /images/projects/vpn-unlimited.png
-        featured:
-          name: VPN Unlimited
-          link: https://www.vpnunlimited.com/
-        badges:
-          - "vpn"
-          - "openvpn"
-          - "wiregurad"
-          - "ikev1"
-          - "ikev2"
-        links:
-          # - icon: fa fa-envelope
-          #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
-          - icon: fab fa-github
-            url: https://github.com/rooty/rooty
-          # - icon: fab fa-twitter
-          #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
+      # - title: VPN Unlimited
+      #   content:
+      #     Want to get access to otherwise restricted web content? Do not trust your WiFi connection? Need to ensure online security? Our VPN service sets you free from bandwidth, speed or connection limits! Enjoy your favorite online resources anywhere, anytime!
+      #     VPN Unlimited lets evaluate highest quality of our VPN servers for 10 days free of charge. We offer a choice of time-limited subscriptions.
+      #   image: /images/projects/vpn-unlimited.png
+      #   featured:
+      #     name: VPN Unlimited
+      #     link: https://www.vpnunlimited.com/
+      #   badges:
+      #     - "vpn"
+      #     - "openvpn"
+      #     - "wiregurad"
+      #     - "ikev1"
+      #     - "ikev2"
+      #   links:
+      #     # - icon: fa fa-envelope
+      #     #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
+      #     - icon: fab fa-github
+      #       url: https://github.com/rooty/rooty
+      #     # - icon: fab fa-twitter
+      #     #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: ICN ISP
         content: ICN ISP is a Ukrainian Internet service provider that offers a wide range of services, including high-speed internet access, web hosting, domain registration, and cloud solutions. The company is known for its reliable and secure services, catering to both individual and business clients. ICN ISP has a strong presence in the Ukrainian market and is committed to providing excellent customer support and innovative solutions to meet the evolving needs of its users.
         image: /images/projects/icn.png
@@ -643,12 +643,12 @@ params:
           name: ICN ISP
           link: https://icn.ua/
 
-      - title: 111PIX UA - FILMON TV FREE LIVE TV MOVIES AND SOCIAL TELEVISION
-        content: Watch free 600 Free Live TV Channels. See 45000 Complimentary movies TV shows and documentaries. Record Local TV zero cost. View Horror Movies at no charge!
-        image: /images/projects/111pixua.png
-        # featured:
-        #   name: 111PIX UA
-        #   link: https://www.roznica.com.ua/
+      # - title: 111PIX UA - FILMON TV FREE LIVE TV MOVIES AND SOCIAL TELEVISION
+      #   content: Watch free 600 Free Live TV Channels. See 45000 Complimentary movies TV shows and documentaries. Record Local TV zero cost. View Horror Movies at no charge!
+      #   image: /images/projects/111pixua.png
+      #   # featured:
+      #   #   name: 111PIX UA
+      #   #   link: https://www.roznica.com.ua/
 
       - title: Roznica
         content: Internet shop of household appliances and electronics
@@ -672,19 +672,19 @@ params:
         #   - icon: fab fa-github
         #     url: https://github.com/rooty/tele-bot
 
-      - title: Filmon.com
-        content: Live show/tele
-        image: /images/projects/filmon.png
-        featured:
-          name: Filmon.com
-          link: https://www.filmon.com/
+      # - title: Filmon.com
+      #   content: Live show/tele
+      #   image: /images/projects/filmon.png
+      #   featured:
+      #     name: Filmon.com
+      #     link: https://www.filmon.com/
 
-      - title: BattleCam.Com
-        content: Live Show
-        image: /images/projects/battlecam.png
-        featured:
-          name: BattleCam.Com
-          link: https://www.battlecam.com/
+      # - title: BattleCam.Com
+      #   content: Live Show
+      #   image: /images/projects/battlecam.png
+      #   featured:
+      #     name: BattleCam.Com
+      #     link: https://www.battlecam.com/
 
   #Contact
   contact:
