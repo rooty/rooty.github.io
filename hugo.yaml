@@ -458,12 +458,12 @@ params:
           - "radar"
         featured:
           name: weather-forecast-radar
-          link: https://github.com/rooty/wh-radar
+          link: https://github.com/rooty/wh-radar/
         links:
           # - icon: fa fa-envelope
           #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
           - icon: fab fa-github
-            url: https://github.com/rooty/uptime/
+            url: https://github.com/rooty/wh-radar/
           # - icon: fab fa-twitter
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: PHP-FPM Watchdog
@@ -482,7 +482,7 @@ params:
           # - icon: fa fa-envelope
           #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
           - icon: fab fa-github
-            url: https://github.com/rooty/uptime/
+            url: https://github.com/rooty/php-watch-dog/
           # - icon: fab fa-twitter
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: AstroProgram
@@ -492,8 +492,8 @@ params:
           гадания (Таро, руны, И-Цзин и др.), публичные ссылки, AI-разбор и Telegram-бот.
         image: /images/projects/astro.png
         badges:
-          - "js"
-          - "uptime"
+          - "Go"
+          - "Web-сервис"
         featured:
           name: AstroProgram
           link: https://github.com/rooty/astro/
@@ -501,7 +501,7 @@ params:
           # - icon: fa fa-envelope
           #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
           - icon: fab fa-github
-            url: https://github.com/rooty/uptime/
+            url: https://github.com/rooty/astro/
           # - icon: fab fa-twitter
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: UptimeMonitor
