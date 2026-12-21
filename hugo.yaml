@@ -119,8 +119,8 @@ params:
     disableSearch: true
     # searchPlaceholder: "Search"
     stickyNavBar:
-      enable : true
-      showOnScrollUp : true
+      enable: true
+      showOnScrollUp: true
     enableSeparator: false
     menus:
       disableAbout: false
@@ -137,10 +137,10 @@ params:
     title: "Vitalii Mikhnevych."
     subtitle: "I'm a Engineer"
     content: |
-        I am an engineer with over 20 years of experience in IT industry. 
-        I have an experience in DevOps/Telecom/Networking/Hosting/R&D/Infrastructure/ Virtualization/Support areas; 
-        have used DevOps stack and tools like: Ansible/Puppet/Docker/K8S/AWS/GCloud/Jenkins, bash on Linux power admin needs. 
-        Python and Golang on code understanding level such that needed in DevOps concept.
+      I am an engineer with over 20 years of experience in IT industry. 
+      I have an experience in DevOps/Telecom/Networking/Hosting/R&D/Infrastructure/ Virtualization/Support areas; 
+      have used DevOps stack and tools like: Ansible/Puppet/Docker/K8S/AWS/GCloud/Jenkins, bash on Linux power admin needs. 
+      Python and Golang on code understanding level such that needed in DevOps concept.
 
     image: /images/green.jpeg
     bottomImage:
@@ -173,7 +173,7 @@ params:
     image: "/images/mvv3.jpg"
     content: |
       I am an engineer with over 20 years of experience in IT industry.
-    
+
     skills:
       enable: true
       title: "Technologies & Tools:"
@@ -211,8 +211,6 @@ params:
         - "Qdrant"
         - "Apache Tika"
 
-
-
   # Experience
   experience:
     enable: true
@@ -226,11 +224,11 @@ params:
           enable: true
           name: "Smart-Biz"
           url: "https://smart-biz.pl"
-        content: |            
-            - LLM Agents
-            - Model Context Protocol (MCP)
-            - Scipts - bash, python
-            - Hermes Agent
+        content: |
+          - LLM Agents
+          - Model Context Protocol (MCP)
+          - Scipts - bash, python
+          - Hermes Agent
       - job: "DevOps Engineer"
         company: "TopTenLead"
         companyUrl: "https://toptenlead.com"
@@ -239,11 +237,11 @@ params:
           enable: true
           name: "TopTenLead"
           url: "https://toptenlead.com"
-        content: |            
-            - Cloud hosting
-            - Continuous integration tools
-            - Scipts - bash, python
-            - Monitoring: Prometheus/Grafana
+        content: |
+          - Cloud hosting
+          - Continuous integration tools
+          - Scipts - bash, python
+          - Monitoring: Prometheus/Grafana
 
       - job: "DevOps Engineer"
         company: "Aptito"
@@ -253,7 +251,7 @@ params:
           enable: true
           name: "Aptito POS"
           url: "https://aptito.com"
-        content: | 
+        content: |
           - Cloud: Azure, Azure Stack, DigitalOcean
           - Containers: Docker Swarm
           - Database: MySQL, Redis, Elasticsearch
@@ -376,7 +374,7 @@ params:
           - design inserting;
           - worked on web-sites optimization for search engines: Google, Yandex
           - Environment: Linux, MySQL, Django, Javascript, Nginx, CSS 2.*
-          
+
       - job: "Senior Unix System Administrator"
         company: "ICN ISP"
         companyUrl: "https://icn.ua"
@@ -450,8 +448,31 @@ params:
     enable: true
     # title: "Custom Name"
     items:
+      - title: UptimeMonitor
+        content: >
+          Features. Приложение решает две задачи: хранит сниппеты, 
+          заметки и секреты в SnippetBook и контролирует доступность сервисов и почтовых 
+          доменов в Local Uptime Board. Оно работает как локальный Go-сервер с Gin, 
+          SQLite и vanilla JavaScript без frontend bundler. Секреты шифруются 
+          локальным AES-256-GCM ключом; синхронизация и multi-user режим не 
+          используются.
+        image: /images/projects/proxy-vpn.png
+        badges:
+          - "js"
+          - "uptime"
+        featured:
+          name: UptimeMonitor
+          link: https://github.com/rooty/uptime/
+        links:
+          # - icon: fa fa-envelope
+          #   url: mailto:?subject=Hugo%20Profile%20Template&body=Check%20it%20out:%20https%3a%2f%2fhugo-profile.netlify.app%2fblog%2fmarkdown-syntax%2f
+          - icon: fab fa-github
+            url: https://github.com/rooty/uptime/
+          # - icon: fab fa-twitter
+          #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: Proxy+OpenVpn
-        content: Features. Supports CONNECT method and forwarding of HTTPS connections. 
+        content:
+          Features. Supports CONNECT method and forwarding of HTTPS connections.
           Supports TLS operation mode (HTTP(S) proxy over TLS).
           Supports client authentication with client TLS certificates.
           Supports HTTP/2.
@@ -472,11 +493,11 @@ params:
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: Proxy+Wireguard
         content: |
-            - Features
-            - Supports CONNECT method and forwarding of HTTPS connections
-            - Supports TLS operation mode (HTTP(S) proxy over TLS)
-            - Supports client authentication with client TLS certificates
-            - Supports HTTP/2
+          - Features
+          - Supports CONNECT method and forwarding of HTTPS connections
+          - Supports TLS operation mode (HTTP(S) proxy over TLS)
+          - Supports client authentication with client TLS certificates
+          - Supports HTTP/2
         image: /images/projects/proxy-vpn-2.png
         badges:
           - "vpn"
@@ -495,7 +516,7 @@ params:
 
       - title: Proxy-LLM
         content: |
-            - Requests to LLMs and other AI services through a proxy server
+          - Requests to LLMs and other AI services through a proxy server
         image: /images/projects/proxy-llm.png
         badges:
           - "llm"
@@ -515,10 +536,10 @@ params:
 
       - title: KeepSolid
         content: |
-            KeepSolid is an international product development company headquartered in New York, USA. 
-            We offer a wide range of solutions and services - from improved productivity to data protection 
-            and internet security - for both individual and corporate clients. Our key services and solutions 
-            are VPN Unlimited, Photo Transfer WiFi, Private Browser and To Do Checklist.
+          KeepSolid is an international product development company headquartered in New York, USA. 
+          We offer a wide range of solutions and services - from improved productivity to data protection 
+          and internet security - for both individual and corporate clients. Our key services and solutions 
+          are VPN Unlimited, Photo Transfer WiFi, Private Browser and To Do Checklist.
         image: /images/projects/keepsolid.png
         featured:
           name: VPN Unlimited
@@ -539,8 +560,9 @@ params:
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
 
       - title: VPN Unlimited
-        content: Want to get access to otherwise restricted web content? Do not trust your WiFi connection? Need to ensure online security? Our VPN service sets you free from bandwidth, speed or connection limits! Enjoy your favorite online resources anywhere, anytime!
-                VPN Unlimited lets evaluate highest quality of our VPN servers for 10 days free of charge. We offer a choice of time-limited subscriptions.
+        content:
+          Want to get access to otherwise restricted web content? Do not trust your WiFi connection? Need to ensure online security? Our VPN service sets you free from bandwidth, speed or connection limits! Enjoy your favorite online resources anywhere, anytime!
+          VPN Unlimited lets evaluate highest quality of our VPN servers for 10 days free of charge. We offer a choice of time-limited subscriptions.
         image: /images/projects/vpn-unlimited.png
         featured:
           name: VPN Unlimited
@@ -559,15 +581,14 @@ params:
           # - icon: fab fa-twitter
           #   url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fgurusabarish%2Fhugo-profile
       - title: ICN ISP
-        content: ICN ISP is a Ukrainian Internet service provider that offers a wide range of services, including high-speed internet access, web hosting, domain registration, and cloud solutions. The company is known for its reliable and secure services, catering to both individual and business clients. ICN ISP has a strong presence in the Ukrainian market and is committed to providing excellent customer support and innovative solutions to meet the evolving needs of its users.              
+        content: ICN ISP is a Ukrainian Internet service provider that offers a wide range of services, including high-speed internet access, web hosting, domain registration, and cloud solutions. The company is known for its reliable and secure services, catering to both individual and business clients. ICN ISP has a strong presence in the Ukrainian market and is committed to providing excellent customer support and innovative solutions to meet the evolving needs of its users.
         image: /images/projects/icn.png
         featured:
           name: ICN ISP
           link: https://icn.ua/
 
-
       - title: 111PIX UA - FILMON TV FREE LIVE TV MOVIES AND SOCIAL TELEVISION
-        content: Watch free 600 Free Live TV Channels. See 45000 Complimentary movies TV shows and documentaries. Record Local TV zero cost. View Horror Movies at no charge!  
+        content: Watch free 600 Free Live TV Channels. See 45000 Complimentary movies TV shows and documentaries. Record Local TV zero cost. View Horror Movies at no charge!
         image: /images/projects/111pixua.png
         # featured:
         #   name: 111PIX UA
@@ -575,15 +596,16 @@ params:
 
       - title: Roznica
         content: Internet shop of household appliances and electronics
-                 Roznica is a Ukrainian online store of household appliances and electronics. The store offers a wide range of products, including smartphones, laptops, tablets, TVs, home appliances, and more. Roznica provides customers with the opportunity to purchase high-quality products at competitive prices.  
+          Roznica is a Ukrainian online store of household appliances and electronics. The store offers a wide range of products, including smartphones, laptops, tablets, TVs, home appliances, and more. Roznica provides customers with the opportunity to purchase high-quality products at competitive prices.
         image: /images/projects/roznica.png
         featured:
           name: Roznica
           link: https://www.roznica.com.ua/
 
       - title: FlyElephant
-        content: Cloud marketplace for data collection and high-performance computing
-                 The system is developed for data collection and processing and various kinds of high-performance computing using either existing software packages or your own tailored programs. Developers can integrate their own software or services into the system, or make the same available on paid basis or free of charge. Owners of resources can connect their computing facilities to the system to get additional profit from their lease.
+        content:
+          Cloud marketplace for data collection and high-performance computing
+          The system is developed for data collection and processing and various kinds of high-performance computing using either existing software packages or your own tailored programs. Developers can integrate their own software or services into the system, or make the same available on paid basis or free of charge. Owners of resources can connect their computing facilities to the system to get additional profit from their lease.
         image: /images/projects/converter.jpg
         featured:
           name: Cloud marketplace for data collection and high-performance computing
@@ -608,7 +630,6 @@ params:
           name: BattleCam.Com
           link: https://www.battlecam.com/
 
-
   #Contact
   contact:
     enable: true
@@ -631,8 +652,8 @@ params:
       enable: true
       disableFeaturedImage: false
       socialNetworks:
-       github: https://github.com/rooty
-       linkedin: https://linkedin.com/in/rooty
+        github: https://github.com/rooty
+        linkedin: https://linkedin.com/in/rooty
     #   twitter: https://twitter.com
     #   instagram: https://instagram.com
     #   facebook: https://facebook.com
@@ -659,7 +680,6 @@ params:
     copyright: "All rights reserved"
     pageNotFound: "Page not found"
     emailText: "Check out this site"
-
 
   datesFormat:
     article: "Jan 2, 2006"
