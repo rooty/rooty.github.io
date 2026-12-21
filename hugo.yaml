@@ -453,9 +453,9 @@ params:
           Features.  Небольшой сервис на Python 3, который опрашивает status-страницу PHP-FPM напрямую по FastCGI. 
           После заданного числа неудачных проверок сервис отправляет уведомление, выполняет команду перезапуска 
           PHP-FPM и выдерживает паузу перед следующей проверкой. Внешние Python-зависимости не требуются.
-        image: /images/projects/php-fpm-watchdog.png
+        image: /images/projects/php-fpm-watch-dog.png
         badges:
-          - "js"
+          - "php"
           - "uptime"
         featured:
           name: AstroProgram
