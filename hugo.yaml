@@ -456,7 +456,7 @@ params:
           SQLite и vanilla JavaScript без frontend bundler. Секреты шифруются 
           локальным AES-256-GCM ключом; синхронизация и multi-user режим не 
           используются.
-        image: /images/projects/proxy-vpn.png
+        image: /images/projects/uptime-monitor.png
         badges:
           - "js"
           - "uptime"
